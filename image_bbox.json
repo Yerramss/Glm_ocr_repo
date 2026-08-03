@@ -1,0 +1,1290 @@
+[
+    [
+        {
+            "index": 0,
+            "label": "text",
+            "bbox_2d": [
+                0,
+                66,
+                92,
+                101
+            ],
+            "polygon": [
+                [
+                    5,
+                    66
+                ],
+                [
+                    0,
+                    71
+                ],
+                [
+                    0,
+                    101
+                ],
+                [
+                    91,
+                    101
+                ],
+                [
+                    91,
+                    71
+                ],
+                [
+                    14,
+                    66
+                ]
+            ],
+            "content": "## cts",
+            "native_label": "paragraph_title"
+        },
+        {
+            "index": 1,
+            "label": "table",
+            "bbox_2d": [
+                0,
+                216,
+                151,
+                589
+            ],
+            "polygon": [
+                [
+                    0,
+                    221
+                ],
+                [
+                    0,
+                    584
+                ],
+                [
+                    150,
+                    584
+                ],
+                [
+                    150,
+                    520
+                ],
+                [
+                    105,
+                    221
+                ],
+                [
+                    100,
+                    216
+                ],
+                [
+                    85,
+                    216
+                ]
+            ],
+            "content": "0%\n0%\n3%\n3%\n14%\n0%\n0%\n2%\n6%\n6%\n4%",
+            "native_label": "table"
+        },
+        {
+            "index": 2,
+            "label": "text",
+            "bbox_2d": [
+                0,
+                104,
+                93,
+                147
+            ],
+            "polygon": [
+                [
+                    0,
+                    104
+                ],
+                [
+                    0,
+                    142
+                ],
+                [
+                    92,
+                    142
+                ],
+                [
+                    92,
+                    104
+                ]
+            ],
+            "content": "[30g]",
+            "native_label": "text"
+        },
+        {
+            "index": 3,
+            "label": "text",
+            "bbox_2d": [
+                0,
+                170,
+                95,
+                210
+            ],
+            "polygon": [
+                [
+                    0,
+                    170
+                ],
+                [
+                    0,
+                    209
+                ],
+                [
+                    94,
+                    209
+                ],
+                [
+                    94,
+                    170
+                ]
+            ],
+            "content": "## 70",
+            "native_label": "paragraph_title"
+        },
+        {
+            "index": 4,
+            "label": "text",
+            "bbox_2d": [
+                174,
+                81,
+                914,
+                141
+            ],
+            "polygon": [
+                [
+                    174,
+                    86
+                ],
+                [
+                    174,
+                    111
+                ],
+                [
+                    220,
+                    116
+                ],
+                [
+                    350,
+                    121
+                ],
+                [
+                    360,
+                    121
+                ],
+                [
+                    450,
+                    126
+                ],
+                [
+                    569,
+                    131
+                ],
+                [
+                    715,
+                    136
+                ],
+                [
+                    913,
+                    141
+                ],
+                [
+                    913,
+                    111
+                ],
+                [
+                    878,
+                    106
+                ],
+                [
+                    558,
+                    91
+                ]
+            ],
+            "content": "## REAL INGREDIENTS TO CROW ABOUT",
+            "native_label": "paragraph_title"
+        },
+        {
+            "index": 5,
+            "label": "text",
+            "bbox_2d": [
+                177,
+                122,
+                937,
+                179
+            ],
+            "polygon": [
+                [
+                    177,
+                    122
+                ],
+                [
+                    177,
+                    143
+                ],
+                [
+                    243,
+                    148
+                ],
+                [
+                    488,
+                    153
+                ],
+                [
+                    572,
+                    158
+                ],
+                [
+                    642,
+                    163
+                ],
+                [
+                    898,
+                    178
+                ],
+                [
+                    932,
+                    178
+                ],
+                [
+                    936,
+                    163
+                ],
+                [
+                    932,
+                    153
+                ],
+                [
+                    681,
+                    138
+                ],
+                [
+                    571,
+                    133
+                ],
+                [
+                    502,
+                    128
+                ]
+            ],
+            "content": "almonds, coconut, sunflower seeds, dates, pecans pumpkin seeds, coconut coconut oil dates, pecans",
+            "native_label": "text"
+        },
+        {
+            "index": 6,
+            "label": "text",
+            "bbox_2d": [
+                179,
+                153,
+                935,
+                208
+            ],
+            "polygon": [
+                [
+                    179,
+                    173
+                ],
+                [
+                    200,
+                    178
+                ],
+                [
+                    243,
+                    178
+                ],
+                [
+                    494,
+                    178
+                ],
+                [
+                    630,
+                    188
+                ],
+                [
+                    675,
+                    193
+                ],
+                [
+                    934,
+                    208
+                ],
+                [
+                    934,
+                    183
+                ],
+                [
+                    704,
+                    168
+                ],
+                [
+                    579,
+                    158
+                ],
+                [
+                    479,
+                    153
+                ],
+                [
+                    184,
+                    153
+                ]
+            ],
+            "content": "strawberries bananas vanilla seeds chia seeds flax seeds coconut oil seeds",
+            "native_label": "text"
+        },
+        {
+            "index": 7,
+            "label": "text",
+            "bbox_2d": [
+                181,
+                181,
+                749,
+                226
+            ],
+            "polygon": [
+                [
+                    181,
+                    186
+                ],
+                [
+                    181,
+                    205
+                ],
+                [
+                    510,
+                    210
+                ],
+                [
+                    560,
+                    215
+                ],
+                [
+                    630,
+                    220
+                ],
+                [
+                    685,
+                    225
+                ],
+                [
+                    748,
+                    225
+                ],
+                [
+                    748,
+                    206
+                ],
+                [
+                    684,
+                    201
+                ],
+                [
+                    575,
+                    191
+                ],
+                [
+                    515,
+                    186
+                ],
+                [
+                    410,
+                    181
+                ],
+                [
+                    381,
+                    181
+                ]
+            ],
+            "content": "strawberries, bananas, vanilla extract",
+            "native_label": "text"
+        },
+        {
+            "index": 8,
+            "label": "text",
+            "bbox_2d": [
+                176,
+                208,
+                552,
+                263
+            ],
+            "polygon": [
+                [
+                    182,
+                    213
+                ],
+                [
+                    182,
+                    253
+                ],
+                [
+                    186,
+                    258
+                ],
+                [
+                    195,
+                    258
+                ],
+                [
+                    444,
+                    258
+                ],
+                [
+                    513,
+                    262
+                ],
+                [
+                    547,
+                    262
+                ],
+                [
+                    551,
+                    218
+                ],
+                [
+                    517,
+                    213
+                ],
+                [
+                    462,
+                    208
+                ],
+                [
+                    226,
+                    208
+                ]
+            ],
+            "content": "*Not a low calorie food. Made in a facility that also processes dairy, wheat, tree nuts, peanut, egg, sesame and soy.",
+            "native_label": "text"
+        },
+        {
+            "index": 9,
+            "label": "text",
+            "bbox_2d": [
+                577,
+                224,
+                992,
+                279
+            ],
+            "polygon": [
+                [
+                    582,
+                    224
+                ],
+                [
+                    582,
+                    253
+                ],
+                [
+                    612,
+                    258
+                ],
+                [
+                    692,
+                    263
+                ],
+                [
+                    773,
+                    268
+                ],
+                [
+                    873,
+                    273
+                ],
+                [
+                    937,
+                    278
+                ],
+                [
+                    991,
+                    278
+                ],
+                [
+                    986,
+                    244
+                ],
+                [
+                    876,
+                    239
+                ],
+                [
+                    796,
+                    234
+                ],
+                [
+                    711,
+                    229
+                ],
+                [
+                    636,
+                    224
+                ]
+            ],
+            "content": "CONTAINS: Tree nuts (almonds, coconut, pecans).\n\nCAUTION: May contain pit or nut shell fragments.",
+            "native_label": "text"
+        },
+        {
+            "index": 10,
+            "label": "text",
+            "bbox_2d": [
+                181,
+                291,
+                637,
+                325
+            ],
+            "polygon": [
+                [
+                    181,
+                    296
+                ],
+                [
+                    181,
+                    300
+                ],
+                [
+                    186,
+                    315
+                ],
+                [
+                    482,
+                    320
+                ],
+                [
+                    552,
+                    325
+                ],
+                [
+                    636,
+                    325
+                ],
+                [
+                    636,
+                    306
+                ],
+                [
+                    566,
+                    301
+                ],
+                [
+                    496,
+                    296
+                ]
+            ],
+            "content": "## We're not food scienlists or magicians.",
+            "native_label": "paragraph_title"
+        },
+        {
+            "index": 11,
+            "label": "text",
+            "bbox_2d": [
+                182,
+                312,
+                640,
+                441
+            ],
+            "polygon": [
+                [
+                    187,
+                    317
+                ],
+                [
+                    187,
+                    386
+                ],
+                [
+                    197,
+                    440
+                ],
+                [
+                    630,
+                    436
+                ],
+                [
+                    635,
+                    431
+                ],
+                [
+                    639,
+                    327
+                ],
+                [
+                    545,
+                    322
+                ],
+                [
+                    476,
+                    317
+                ]
+            ],
+            "content": "We're a small team of passionate foodies who believe real food tastes better (food grown on a farm, not in a lab). I guess you could say we're a lot like this granola-subtly sweet, very crunchy, and unapologetically real.",
+            "native_label": "text"
+        },
+        {
+            "index": 12,
+            "label": "text",
+            "bbox_2d": [
+                199,
+                445,
+                617,
+                532
+            ],
+            "polygon": [
+                [
+                    616,
+                    451
+                ],
+                [
+                    611,
+                    445
+                ],
+                [
+                    597,
+                    445
+                ],
+                [
+                    586,
+                    445
+                ],
+                [
+                    446,
+                    445
+                ],
+                [
+                    199,
+                    451
+                ],
+                [
+                    204,
+                    531
+                ],
+                [
+                    450,
+                    531
+                ],
+                [
+                    546,
+                    526
+                ],
+                [
+                    616,
+                    521
+                ]
+            ],
+            "content": "Meet our Rise & Shine Mix, a granola-trail mix hybrid of delicious. Shine your brightest with this fruit-forward, vibrant fan-favorite!",
+            "native_label": "text"
+        },
+        {
+            "index": 13,
+            "label": "image",
+            "bbox_2d": [
+                214,
+                534,
+                493,
+                577
+            ],
+            "polygon": [
+                [
+                    214,
+                    539
+                ],
+                [
+                    214,
+                    576
+                ],
+                [
+                    492,
+                    576
+                ],
+                [
+                    492,
+                    534
+                ],
+                [
+                    330,
+                    534
+                ]
+            ],
+            "content": "Hannah + Brady",
+            "native_label": "image"
+        },
+        {
+            "index": 14,
+            "label": "text",
+            "bbox_2d": [
+                675,
+                311,
+                945,
+                343
+            ],
+            "polygon": [
+                [
+                    675,
+                    316
+                ],
+                [
+                    675,
+                    329
+                ],
+                [
+                    705,
+                    333
+                ],
+                [
+                    820,
+                    338
+                ],
+                [
+                    901,
+                    342
+                ],
+                [
+                    944,
+                    342
+                ],
+                [
+                    944,
+                    325
+                ],
+                [
+                    939,
+                    320
+                ],
+                [
+                    854,
+                    316
+                ]
+            ],
+            "content": "## JUST ADD MILK",
+            "native_label": "paragraph_title"
+        },
+        {
+            "index": 15,
+            "label": "text",
+            "bbox_2d": [
+                704,
+                335,
+                945,
+                394
+            ],
+            "polygon": [
+                [
+                    704,
+                    340
+                ],
+                [
+                    704,
+                    389
+                ],
+                [
+                    865,
+                    393
+                ],
+                [
+                    944,
+                    393
+                ],
+                [
+                    944,
+                    345
+                ],
+                [
+                    879,
+                    340
+                ],
+                [
+                    784,
+                    335
+                ],
+                [
+                    719,
+                    335
+                ]
+            ],
+            "content": "Add a cold splash of your favorite milk. grab a spoon & enjoy!",
+            "native_label": "text"
+        },
+        {
+            "index": 16,
+            "label": "text",
+            "bbox_2d": [
+                661,
+                411,
+                921,
+                437
+            ],
+            "polygon": [
+                [
+                    667,
+                    417
+                ],
+                [
+                    667,
+                    436
+                ],
+                [
+                    919,
+                    436
+                ],
+                [
+                    919,
+                    417
+                ],
+                [
+                    706,
+                    411
+                ],
+                [
+                    681,
+                    411
+                ],
+                [
+                    676,
+                    411
+                ],
+                [
+                    671,
+                    411
+                ]
+            ],
+            "content": "## USE AS TOPPING",
+            "native_label": "paragraph_title"
+        },
+        {
+            "index": 17,
+            "label": "text",
+            "bbox_2d": [
+                698,
+                436,
+                936,
+                490
+            ],
+            "polygon": [
+                [
+                    698,
+                    441
+                ],
+                [
+                    698,
+                    490
+                ],
+                [
+                    768,
+                    490
+                ],
+                [
+                    785,
+                    490
+                ],
+                [
+                    829,
+                    490
+                ],
+                [
+                    880,
+                    490
+                ],
+                [
+                    885,
+                    490
+                ],
+                [
+                    906,
+                    490
+                ],
+                [
+                    935,
+                    490
+                ],
+                [
+                    935,
+                    441
+                ]
+            ],
+            "content": "For smoothies, catmeal, pancakes, yogurt, you get the idea.",
+            "native_label": "text"
+        },
+        {
+            "index": 18,
+            "label": "image",
+            "bbox_2d": [
+                0,
+                502,
+                997,
+                899
+            ],
+            "polygon": [
+                [
+                    996,
+                    513
+                ],
+                [
+                    644,
+                    502
+                ],
+                [
+                    503,
+                    533
+                ],
+                [
+                    363,
+                    568
+                ],
+                [
+                    328,
+                    573
+                ],
+                [
+                    219,
+                    573
+                ],
+                [
+                    0,
+                    603
+                ],
+                [
+                    0,
+                    829
+                ],
+                [
+                    189,
+                    889
+                ],
+                [
+                    422,
+                    889
+                ],
+                [
+                    808,
+                    884
+                ],
+                [
+                    912,
+                    874
+                ],
+                [
+                    996,
+                    824
+                ]
+            ],
+            "content": "```markdown\n\n6%\n4%\n\nfruit-forward, vibrant fan-favorite!\n\nhow much a nutrient in\na daily diet. 2,000 calories\n\nhannah + brody\n\nBEST BY 03-17-2026\n525076 16 18:23\n\nfrom you! Send us\nSEVENSUNDAYS.COM\n```",
+            "native_label": "image"
+        },
+        {
+            "index": 19,
+            "label": "text",
+            "bbox_2d": [
+                176,
+                895,
+                309,
+                918
+            ],
+            "polygon": [
+                [
+                    176,
+                    895
+                ],
+                [
+                    176,
+                    913
+                ],
+                [
+                    211,
+                    917
+                ],
+                [
+                    308,
+                    917
+                ],
+                [
+                    308,
+                    900
+                ],
+                [
+                    299,
+                    895
+                ]
+            ],
+            "content": "## Certified",
+            "native_label": "paragraph_title"
+        },
+        {
+            "index": 20,
+            "label": "image",
+            "bbox_2d": [
+                0,
+                861,
+                121,
+                1000
+            ],
+            "polygon": [
+                [
+                    0,
+                    861
+                ],
+                [
+                    0,
+                    999
+                ],
+                [
+                    120,
+                    999
+                ],
+                [
+                    120,
+                    891
+                ],
+                [
+                    110,
+                    886
+                ],
+                [
+                    80,
+                    881
+                ],
+                [
+                    60,
+                    876
+                ],
+                [
+                    40,
+                    871
+                ],
+                [
+                    24,
+                    866
+                ],
+                [
+                    4,
+                    861
+                ]
+            ],
+            "content": "```markdown\n\n306 873\n```",
+            "native_label": "image"
+        },
+        {
+            "index": 21,
+            "label": "image",
+            "bbox_2d": [
+                175,
+                919,
+                310,
+                999
+            ],
+            "polygon": [
+                [
+                    181,
+                    919
+                ],
+                [
+                    175,
+                    924
+                ],
+                [
+                    175,
+                    978
+                ],
+                [
+                    181,
+                    998
+                ],
+                [
+                    309,
+                    998
+                ],
+                [
+                    309,
+                    924
+                ],
+                [
+                    304,
+                    919
+                ]
+            ],
+            "content": "B",
+            "native_label": "image"
+        },
+        {
+            "index": 22,
+            "label": "text",
+            "bbox_2d": [
+                338,
+                871,
+                672,
+                943
+            ],
+            "polygon": [
+                [
+                    667,
+                    871
+                ],
+                [
+                    658,
+                    871
+                ],
+                [
+                    624,
+                    876
+                ],
+                [
+                    588,
+                    881
+                ],
+                [
+                    558,
+                    886
+                ],
+                [
+                    508,
+                    890
+                ],
+                [
+                    438,
+                    895
+                ],
+                [
+                    338,
+                    900
+                ],
+                [
+                    338,
+                    943
+                ],
+                [
+                    472,
+                    938
+                ],
+                [
+                    527,
+                    933
+                ],
+                [
+                    567,
+                    928
+                ],
+                [
+                    602,
+                    924
+                ],
+                [
+                    637,
+                    919
+                ],
+                [
+                    667,
+                    914
+                ],
+                [
+                    671,
+                    909
+                ]
+            ],
+            "content": "We meet the highest standards for environmental and social impact. Learn more at sevensundays.com.",
+            "native_label": "text"
+        },
+        {
+            "index": 23,
+            "label": "image",
+            "bbox_2d": [
+                344,
+                958,
+                392,
+                997
+            ],
+            "polygon": [
+                [
+                    344,
+                    958
+                ],
+                [
+                    344,
+                    996
+                ],
+                [
+                    391,
+                    996
+                ],
+                [
+                    391,
+                    991
+                ],
+                [
+                    391,
+                    985
+                ],
+                [
+                    391,
+                    980
+                ],
+                [
+                    387,
+                    958
+                ]
+            ],
+            "content": "PCR",
+            "native_label": "image"
+        },
+        {
+            "index": 24,
+            "label": "text",
+            "bbox_2d": [
+                399,
+                933,
+                642,
+                994
+            ],
+            "polygon": [
+                [
+                    637,
+                    933
+                ],
+                [
+                    604,
+                    933
+                ],
+                [
+                    563,
+                    938
+                ],
+                [
+                    523,
+                    943
+                ],
+                [
+                    454,
+                    948
+                ],
+                [
+                    399,
+                    953
+                ],
+                [
+                    399,
+                    994
+                ],
+                [
+                    458,
+                    994
+                ],
+                [
+                    518,
+                    989
+                ],
+                [
+                    558,
+                    984
+                ],
+                [
+                    607,
+                    979
+                ],
+                [
+                    641,
+                    973
+                ],
+                [
+                    641,
+                    943
+                ]
+            ],
+            "content": "This bag is made from at least 30% post-consumer recycled (PCR) material.",
+            "native_label": "text"
+        }
+    ]
+]

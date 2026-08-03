@@ -1,5 +1,5 @@
 """
-版面分析和OCR处理步骤
+版面分析和OCR处理步骤 :Layout analysis and OCR processing steps
 """
 
 import json
@@ -64,8 +64,10 @@ async def layout_and_ocr(
     try:
         # 调用实际的版面分析和OCR服务
         # 这里需要根据实际的OCR API来实现
+        # Call the actual layout analysis and OCR service
+        # This needs to be implemented based on the actual OCR API
 
-        # 示例：假设我们有一个OCR客户端
+        # 示例：假设我们有一个OCR客户端 :# Example: Assume we have an OCR client
         result = await _call_ocr_service(
             page_size=page_size,
             image_files=image_files,

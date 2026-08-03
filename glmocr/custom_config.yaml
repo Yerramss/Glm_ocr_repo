@@ -1,0 +1,12 @@
+pipeline:
+  maas:
+    enabled: false
+
+  ocr_api:
+    api_host: localhost
+    api_port: 9090 # Must match the mlx-vlm server port
+    model: mlx-community/GLM-OCR-bf16 # Required for mlx-vlm
+    api_path: /chat/completions # Remove /v1 prefix
+  layout:
+    model_dir: PaddlePaddle/PP-DocLayoutV3_safetensors
+
